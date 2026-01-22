@@ -1,0 +1,25 @@
+05-02-2023 23:30:25 | 28696 | 114 | DEBUG | main | Traceback (most recent call last):
+  File "C:\Users\Avinash Chanchal\Desktop\GP-Scraping\main.py", line 101, in getWebsite
+    sub_url = 'https://betalist.com'+web['href']
+TypeError: 'NoneType' object is not subscriptable
+
+06-02-2023 00:36:44 | 28696 | 114 | DEBUG | main | Traceback (most recent call last):
+  File "C:\Users\Avinash Chanchal\Desktop\GP-Scraping\main.py", line 101, in getWebsite
+    sub_url = 'https://betalist.com'+web['href']
+TypeError: 'NoneType' object is not subscriptable
+
+06-02-2023 01:51:25 | 28696 | 114 | DEBUG | main | Traceback (most recent call last):
+  File "C:\Users\Avinash Chanchal\Desktop\GP-Scraping\main.py", line 101, in getWebsite
+    sub_url = 'https://betalist.com'+web['href']
+TypeError: 'NoneType' object is not subscriptable
+
+06-02-2023 02:29:44 | 28696 | 114 | DEBUG | main | Traceback (most recent call last):
+  File "C:\Users\Avinash Chanchal\Desktop\GP-Scraping\main.py", line 101, in getWebsite
+    sub_url = 'https://betalist.com'+web['href']
+TypeError: 'NoneType' object is not subscriptable
+
+06-02-2023 04:08:20 | 28696 | 114 | DEBUG | main | Traceback (most recent call last):
+  File "C:\Users\Avinash Chanchal\Desktop\GP-Scraping\main.py", line 101, in getWebsite
+    sub_url = 'https://betalist.com'+web['href']
+TypeError: 'NoneType' object is not subscriptable
+
